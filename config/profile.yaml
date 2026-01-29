@@ -1,0 +1,38 @@
+# Personal AI OS - 用户简历配置
+# 此文件存储个人背景信息，用于 Agent 上下文
+
+basic_info:
+  role: "AI Engineer (Transitioning)"
+  experience_years: 8
+  location: "Hangzhou"
+  summary: "33岁女生，8年开发经验（6.5年前端，1.5年AI/RAG/Agent），目前转型AI工程师。"
+
+skills:
+  frontend:
+    - "React"
+    - "Vue"
+    - "Next.js"
+  ai:
+    - "RAG"
+    - "LangGraph"
+    - "LLaMA-Factory"
+    - "Agent Development"
+  backend:
+    - "Python"
+    - "FastAPI"
+    - "Node.js"
+
+preferences:
+  min_salary: 25000
+  target_positions:
+    - "AI Engineer"
+    - "AI Application Developer"
+  preferred_cities:
+    - "Hangzhou"
+    - "Remote"
+  work_type: "full-time"
+
+career_highlights:
+  - "从前端开发成功转型 AI 工程师"
+  - "擅长 RAG 系统和 Agent 开发"
+  - "具有完整的全栈开发能力"
